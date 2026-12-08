@@ -2,7 +2,7 @@
   "login": "longbe126",
   "level": 6,
   "overall": "D",
-  "overallPercentile": 0.4533267710093417,
+  "overallPercentile": 0.4476659223534299,
   "layout": "default",
   "class": {
     "name": "Blade Master",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 10,
+      "value": 9,
       "rank": "A",
-      "percentile": 0.9348315269247548
+      "percentile": 0.9145434310833055
     },
     {
       "code": "LUK",
@@ -101,7 +101,7 @@
     {
       "id": "gate-opener",
       "tier": 1,
-      "value": 7
+      "value": 6
     },
     {
       "id": "raider",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-07",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-06",
         "cleared": 1,
@@ -415,5 +420,5 @@
       "average"
     ]
   },
-  "syncedAt": "2026-12-06T23:15:45.737Z"
+  "syncedAt": "2026-12-08T05:38:41.666Z"
 }
